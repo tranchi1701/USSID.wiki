@@ -1,18 +1,17 @@
 # Welcome to the USSID wiki!
 
-### Project Name: United States Socioeconomic Indicators Database (USSID)
+## Project Name: United States Socioeconomic Indicators Database (USSID)
 
-### I. Team info: 
+## I. Team info: 
 1. Chi Vuong (temporary leader, as when I start the project I couldn't contact the other member).
 - Phone number: 325-895-6997
 - Email: cvuong@angelo.edu / tranchi1701@gmail.com (primary mail)
 2. Alejandro Zuniga
 
-### II. Project Repo: 
+## II. Project Repo: 
 GitHub repo address
 
-### III. Project Description: 
-## Project Description: Socioeconomic Inequality in the United States
+## III. Project Description: 
 
 This project aims to develop a relational database to organize, manage, and analyze socioeconomic inequality across the United States. Using publicly available datasets from the U.S. Census Bureau and Data.gov, the database will integrate information on household income, income distribution, poverty, education, employment, and geographic characteristics.
 
@@ -22,7 +21,7 @@ From a database management perspective, the project will focus on designing a no
 
 Ultimately, the project seeks to establish a structured and reusable database that supports efficient SQL queries, comparative socioeconomic analysis, and data visualization. It will demonstrate how relational database design and statistical analysis can be combined to investigate socioeconomic disparities in the United States.
 
-### IV. Dataset: 
+## IV. Dataset: 
 **Source 1 — Scholarly Article**
 
 Spielman, S. E., Folch, D., & Nagle, N. (2014). Patterns and causes of uncertainty in the American Community Survey. *Applied Geography, 46*, 147–157. https://doi.org/10.1016/j.apgeog.2013.11.002
@@ -97,9 +96,9 @@ U.S. Census Bureau. (2024). *ACS 5-year data profiles* [Data set]. https://api.c
 
 This dataset provides socioeconomic information across U.S. geographic areas, including income, employment, education, and poverty indicators. It will serve as the principal data source for populating the proposed database. Its geographic identifiers, indicator variables, and statistical estimates will inform the design of the database's major data areas and relationships.
 
-### VI. Project details: How do you plan to use the dataset(s) in your project towards the project goals. Give a list of items to-do. These should be Learning Tasks, like prediction, classification, etc. Make a list of at least 5, covering as many types of learning tasks like, prediction(s), classification(s), clustering, etc. This list will be updated later to address the upcoming assignments.
+## VI. Project details: How do you plan to use the dataset(s) in your project towards the project goals. Give a list of items to-do. These should be Learning Tasks, like prediction, classification, etc. Make a list of at least 5, covering as many types of learning tasks like, prediction(s), classification(s), clustering, etc. This list will be updated later to address the upcoming assignments.
 
-### VII. References:
+## VII. References:
 
 Spielman, S. E., Folch, D., & Nagle, N. (2014). Patterns and causes of uncertainty in the American Community Survey. Applied Geography, 46, 147–157. [https://doi.org/10.1016/j.apgeog.2013.11.002](https://doi.org/10.1016/j.apgeog.2013.11.002?utm_source=chatgpt.com)
 
