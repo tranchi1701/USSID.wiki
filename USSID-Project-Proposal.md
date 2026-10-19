@@ -22,19 +22,19 @@ From a database management perspective, the project will focus on designing a no
 Ultimately, the project seeks to establish a structured and reusable database that supports efficient SQL queries, comparative socioeconomic analysis, and data visualization. It will demonstrate how relational database design and statistical analysis can be combined to investigate socioeconomic disparities in the United States.
 
 ## IV. Dataset: 
-**Source 1 — Scholarly Article**
+### **Source 1 — Scholarly Article**
 
 Spielman, S. E., Folch, D., & Nagle, N. (2014). Patterns and causes of uncertainty in the American Community Survey. *Applied Geography, 46*, 147–157. https://doi.org/10.1016/j.apgeog.2013.11.002
 
 This scholarly article investigates the causes and geographic patterns of statistical uncertainty in American Community Survey estimates. Its findings suggest that socioeconomic observations should not be stored or interpreted without considering their statistical reliability. For the proposed database, this research supports maintaining margins of error and measurement information associated with statistical observations.
 
-**Source 2 — Authoritative Government Source**
+### **Source 2 — Authoritative Government Source**
 
 U.S. Census Bureau. (n.d.). *Research and methodology.* https://www.census.gov/programs-surveys/acs/methodology.html
 
 This governmental resource provides information about American Community Survey methodology, statistical quality, and data collection. It helps establish the importance of maintaining consistent indicator definitions, reporting periods, and source documentation. These considerations directly influence the proposed database's information-management requirements.
 
-**Source 4 — Dataset 1**
+### **Source 3 — Dataset 1**
 
 Name: [State of California - Income Inequality](https://catalog.data.gov/dataset/income-inequality?from_hint=eyJxIjoiaW5lcXVhbGl0eSIsInNvcnQiOiJyZWxldmFuY2UifQ%3D%3D)
 
@@ -55,7 +55,7 @@ IQR and boxplots: Identify unusually unequal locations
 Regression analysis: to quantify the income–inequality relationship (this might be somewhat optional)
 
 
-**Source 5 — Dataset 2**
+### **Source 4 — Dataset 2**
 
 Name: (table 2) Households by Total Money Income, Race, and Hispanic Origin of Householder: 1967 to 2025
 
@@ -74,7 +74,7 @@ Mean–median gap analysis:  Examine income distribution skewness and whether th
 Correlation analysis: As stated, this is a part of a series of 12 tables. A correlation analysis can help us have an insightful view of the data given.
 
 
-**Source 5 — Dataset 3**
+### **Source 5 — Dataset 3**
 
 Name: (table 6) Selected Measures of Household Income Dispersion: 1967 to 2025
 
@@ -90,13 +90,38 @@ Time-series analysis: Determine how income inequality has changed over time usin
 Percentile ratio analysis: Compare high-income and low-income households using P90/P10, P90/P50, and P50/P10 ratios.
 Correlation analysis: Investigate relationships between the Gini coefficient, percentile ratios, and mean–median income gap (between table 2 and this table 6).
 
-**Source 6 — Dataset 4**
+### **Source 6 — Dataset 4**
 
 U.S. Census Bureau. (2024). *ACS 5-year data profiles* [Data set]. https://api.census.gov/data/2024/acs/acs5/profile.html
 
 This dataset provides socioeconomic information across U.S. geographic areas, including income, employment, education, and poverty indicators. It will serve as the principal data source for populating the proposed database. Its geographic identifiers, indicator variables, and statistical estimates will inform the design of the database's major data areas and relationships.
 
-## VI. Project details: How do you plan to use the dataset(s) in your project towards the project goals. Give a list of items to-do. These should be Learning Tasks, like prediction, classification, etc. Make a list of at least 5, covering as many types of learning tasks like, prediction(s), classification(s), clustering, etc. This list will be updated later to address the upcoming assignments.
+## VI. Project details: 
+## Project Details
+
+The project will use four socioeconomic datasets to investigate income inequality across geographic areas, demographic groups, and time periods in the United States. The datasets will be cleaned, standardized, and integrated where their geographic identifiers, reporting periods, and statistical definitions are compatible. The analysis will focus on the relationship between income levels and inequality, the identification of socioeconomic patterns, and changes in income distribution over time.
+
+The following learning tasks are proposed:
+
+1. **Exploratory Data Analysis (EDA) and Statistical Analysis:** Use descriptive statistics, including mean, median, standard deviation, interquartile range (IQR), and boxplots, to examine income distributions and identify unusually high or low inequality across geographic areas and demographic groups.
+
+2. **Regression Analysis (Prediction):** Apply linear regression to investigate whether socioeconomic indicators, such as median household income, poverty rates, educational attainment, and employment levels, can predict the Gini coefficient of a geographic area. Evaluate the model using R² and prediction errors.
+
+3. **Classification:** Categorize geographic areas into low, moderate, and high income-inequality groups based on defined Gini coefficient thresholds. Train a classification model, such as a decision tree, to predict these categories using available socioeconomic indicators.
+
+4. **Clustering (Unsupervised Learning):** Apply K-means clustering to group geographic areas with similar socioeconomic characteristics, including household income, poverty rates, educational attainment, and inequality levels. Examine whether higher-income areas consistently belong to lower-inequality clusters.
+
+5. **Time-Series Analysis:** Analyze changes in the national Gini coefficient and income percentile ratios from 1967 to 2025 using Census Bureau Table 6. Identify long-term trends, periods of increasing or decreasing inequality, and potential changes in the rate of inequality growth.
+
+6. **Correlation Analysis:** Calculate correlation coefficients between income inequality and socioeconomic indicators. Where compatible data are available, examine relationships among the Gini coefficient, median household income, mean–median income gap, poverty rates, and income percentile ratios.
+
+7. **Comparative Analysis:** Compare income inequality across California counties, other U.S. geographic areas, and demographic groups. Use group-by operations and aggregation to investigate whether areas with higher household incomes necessarily experience lower income inequality.
+
+The California Income Inequality dataset will primarily support geographic comparisons and exploratory analysis. Census Bureau Tables 2 and 6 will support historical income distribution analysis, while the ACS 5-year Data Profiles will provide additional socioeconomic variables for regression, classification, clustering, and geographic comparisons.
+
+The results will be presented through statistical summaries, visualizations, and predictive models. These tasks will help evaluate the project's central hypothesis that higher-income geographic areas do not necessarily experience lower income inequality and that income inequality may have increased over time despite economic development.
+
+The proposed tasks may be revised according to data availability, compatibility, and the machine learning techniques introduced in subsequent course assignments.
 
 ## VII. References:
 
