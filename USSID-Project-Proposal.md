@@ -1,4 +1,4 @@
-## Welcome to the USSID wiki!
+# Welcome to the USSID wiki!
 
 ### Project Name: United States Socioeconomic Indicators Database (USSID)
 
