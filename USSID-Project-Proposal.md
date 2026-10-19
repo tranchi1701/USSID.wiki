@@ -3,7 +3,6 @@
 
 ### Team info: 
 1. Chi Vuong (temporary leader, as when I start the project I couldn't contact the other member).
-Contact: 
 - Phone number: 325-895-6997
 - Email: cvuong@angelo.edu / tranchi1701@gmail.com (primary mail)
 Project Repo: GitHub repo address
