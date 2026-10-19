@@ -1,7 +1,7 @@
 ## Welcome to the USSID wiki!
 ### Project Name: United States Socioeconomic Indicators Database (USSID)
 
-Team info: 
+### Team info: 
 1. Chi Vuong (temporary leader, as when I start the project I couldn't contact the other member).
 Contact: 
 - Phone number: 325-895-6997
