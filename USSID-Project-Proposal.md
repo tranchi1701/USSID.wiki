@@ -24,7 +24,63 @@ U.S. Census Bureau. (n.d.). *Research and methodology.* https://www.census.gov/p
 
 This governmental resource provides information about American Community Survey methodology, statistical quality, and data collection. It helps establish the importance of maintaining consistent indicator definitions, reporting periods, and source documentation. These considerations directly influence the proposed database's information-management requirements.
 
-**Source 3 — Credible Dataset**
+**Source 4 — Dataset 1**
+
+Name: [State of California - Income Inequality](https://catalog.data.gov/dataset/income-inequality?from_hint=eyJxIjoiaW5lcXVhbGl0eSIsInNvcnQiOiJyZWxldmFuY2UifQ%3D%3D)
+
+URL: https://catalog.data.gov/dataset/income-inequality?from_hint=eyJxIjoiaW5lcXVhbGl0eSIsInNvcnQiOiJyZWxldmFuY2UifQ%3D%3D
+
+Schema: An Excel file with 4788 instances, 23 attributes. Among that, 3 attributes are all the same for 4788 instances, and 1 is all blank. These attributes cover California income inequality.
+
+Potential challenges:
+
+At the start, I have no idea what this dataset is about (my current understanding about this is that they use an attribute called "Gini index," where 0.0 implies perfect equality, where everybody shares the same income, and 1.0 implies perfect inequality, where some households get income and some get absolutely none - but I still don't know how this index works)
+Too many blank cells - this dataset needs to be worked out on whether they are inapplicable or unknown
+Almost all are from the same race-eth-co and race-et-name: two attributes that do nothing apart from just being there to give contexts.
+The data table is quite old - there's an attribute in there stating this set came from 26.3.2014.
+Method:
+
+Group by and aggregation: to compare counties or regions
+IQR and boxplots: Identify unusually unequal locations
+Regression analysis: to quantify the income–inequality relationship (this might be somewhat optional)
+
+
+**Source 5 — Dataset 2**
+
+Name: (table 2) Households by Total Money Income, Race, and Hispanic Origin of Householder: 1967 to 2025
+
+URL: https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fwww2.census.gov%2Fprograms-surveys%2Fdemo%2Ftables%2Fp60%2F289%2Ftable2.xlsx&wdOrigin=BROWSELINK
+
+Schema: Well-documented Excel table, from the Census Bureau, and can be downloaded as CSV, with 497 instances with some mixed rows for titles and 16 attributes regarding origin/ethnicity of records, as well as being aggregated.
+
+Potential challenge:
+
+Not come from data.gov but from the Census Bureau --> may need to validate source of data?
+Need to be reformatted, as there are legends and annotations everywhere in the original data file.
+This is a sub-table in a series of 12 tables --> need to take a look at other tables for a good view of context.
+Methods:
+
+Mean–median gap analysis:  Examine income distribution skewness and whether the mean increasingly exceeds the median.
+Correlation analysis: As stated, this is a part of a series of 12 tables. A correlation analysis can help us have an insightful view of the data given.
+
+
+**Source 5 — Dataset 3**
+
+Name: (table 6) Selected Measures of Household Income Dispersion: 1967 to 2025
+
+URL: https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fwww2.census.gov%2Fprograms-surveys%2Fdemo%2Ftables%2Fp60%2F289%2Ftable6.xlsx&wdOrigin=BROWSELINK
+
+Schema: this well-documented Excel table is from the Census Bureau, can be downloaded as CSV, and consists of 60 instances being recorded as years from 1967 to 2025. The attributes are mainly record name (year), Gini index, and aggregated data.
+
+Potential challenge: Come from the same source as dataset 2 --> several challenges as aforementioned
+
+Methods:
+
+Time-series analysis: Determine how income inequality has changed over time using the Gini coefficient.
+Percentile ratio analysis: Compare high-income and low-income households using P90/P10, P90/P50, and P50/P10 ratios.
+Correlation analysis: Investigate relationships between the Gini coefficient, percentile ratios, and mean–median income gap (between table 2 and this table 6).
+
+**Source 6 — Dataset 4**
 
 U.S. Census Bureau. (2024). *ACS 5-year data profiles* [Data set]. https://api.census.gov/data/2024/acs/acs5/profile.html
 
