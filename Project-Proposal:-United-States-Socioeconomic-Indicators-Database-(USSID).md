@@ -30,25 +30,18 @@ U.S. Census Bureau. (n.d.). *Research and methodology.* https://www.census.gov/p
 
 This governmental resource provides information about American Community Survey methodology, statistical quality, and data collection. It helps establish the importance of maintaining consistent indicator definitions, reporting periods, and source documentation. These considerations directly influence the proposed database's information-management requirements.
 
-### **Source 3 - Dataset 1**
-
-Name: [State of California - Income Inequality](https://catalog.data.gov/dataset/income-inequality?from_hint=eyJxIjoiaW5lcXVhbGl0eSIsInNvcnQiOiJyZWxldmFuY2UifQ%3D%3D)
-
-URL: https://catalog.data.gov/dataset/income-inequality?from_hint=eyJxIjoiaW5lcXVhbGl0eSIsInNvcnQiOiJyZWxldmFuY2UifQ%3D%3D
-
-Schema: An Excel file with 4788 instances, 23 attributes. Among that, 3 attributes are all the same for 4788 instances, and 1 is all blank. These attributes cover California income inequality.
-
-Potential challenges:
-
-At the start, I have no idea what this dataset is about (my current understanding about this is that they use an attribute called "Gini index," where 0.0 implies perfect equality, where everybody shares the same income, and 1.0 implies perfect inequality, where some households get income and some get absolutely none - but I still don't know how this index works)
-Too many blank cells - this dataset needs to be worked out on whether they are inapplicable or unknown
-Almost all are from the same race-eth-co and race-et-name: two attributes that do nothing apart from just being there to give contexts.
-The data table is quite old - there's an attribute in there stating this set came from 26.3.2014.
-Method:
-
-Group by and aggregation: to compare counties or regions
-IQR and boxplots: Identify unusually unequal locations
-Regression analysis: to quantify the income–inequality relationship (this might be somewhat optional)
+- Name: [State of California - Income Inequality](https://catalog.data.gov/dataset/income-inequality?from_hint=eyJxIjoiaW5lcXVhbGl0eSIsInNvcnQiOiJyZWxldmFuY2UifQ%3D%3D)
+- URL: https://catalog.data.gov/dataset/income-inequality?from_hint=eyJxIjoiaW5lcXVhbGl0eSIsInNvcnQiOiJyZWxldmFuY2UifQ%3D%3D
+- Schema: An Excel file with 4788 instances, 23 attributes. Among that, 3 attributes are all the same for 4788 instances, and 1 is all blank. These attributes cover California income inequality.
+- Potential challenges:
+  * At the start, I have no idea what this dataset is about (my current understanding about this is that they use an attribute called "Gini index," where 0.0 implies perfect equality, where everybody shares the same income, and 1.0 implies perfect inequality, where some households get income and some get absolutely none - but I still don't know how this index works) 
+  * Too many blank cells - this dataset needs to be worked out on whether they are inapplicable or unknown 
+  * Almost all are from the same race-eth-co and race-et-name: two attributes that do nothing apart from just being there to give contexts. 
+  * The data table is quite old - there's an attribute in there stating this set came from 26.3.2014. 
+- Method:
+  * Group by and aggregation: to compare counties or regions 
+  *  IQR and boxplots: Identify unusually unequal locations 
+  * Regression analysis: to quantify the income–inequality relationship (this might be somewhat optional)
 
 
 ### **Source 4 - Dataset 2**
