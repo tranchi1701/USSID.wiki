@@ -12,7 +12,15 @@
 GitHub repo address
 
 ### III. Project Description: 
-Explain the project goal in a paragraph (what problem are you trying to solve, what good you are trying to bring to users, etc.)
+## Project Description: Socioeconomic Inequality in the United States
+
+This project aims to develop a relational database to organize, manage, and analyze socioeconomic inequality across the United States. Using publicly available datasets from the U.S. Census Bureau and Data.gov, the database will integrate information on household income, income distribution, poverty, education, employment, and geographic characteristics.
+
+The primary objective is to examine how income inequality varies across geographic areas, demographic groups, and time periods. The project will use the Gini coefficient, income percentile ratios, and mean–median income differences to measure inequality. Statistical techniques such as group-by aggregation, interquartile range (IQR) analysis, correlation, and time-series analysis will be applied to identify patterns and relationships among socioeconomic indicators.
+
+From a database management perspective, the project will focus on designing a normalized relational schema that connects geographic locations, demographic categories, reporting periods, socioeconomic indicators, and statistical observations. The database will also preserve relevant metadata, including data sources and margins of error where available, to support data reliability and consistency.
+
+Ultimately, the project seeks to establish a structured and reusable database that supports efficient SQL queries, comparative socioeconomic analysis, and data visualization. It will demonstrate how relational database design and statistical analysis can be combined to investigate socioeconomic disparities in the United States.
 
 ### IV. Dataset: 
 **Source 1 — Scholarly Article**
