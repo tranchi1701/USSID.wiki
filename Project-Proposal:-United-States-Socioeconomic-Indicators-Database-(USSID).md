@@ -92,8 +92,7 @@ U.S. Census Bureau. (2024). *ACS 5-year data profiles* [Data set]. https://api.c
 
 This dataset provides socioeconomic information across U.S. geographic areas, including income, employment, education, and poverty indicators. It will serve as the principal data source for populating the proposed database. Its geographic identifiers, indicator variables, and statistical estimates will inform the design of the database's major data areas and relationships.
 
-## VI. Project details: 
-## Project Details
+## VI. Project details:
 
 The project will use four socioeconomic datasets to investigate income inequality across geographic areas, demographic groups, and time periods in the United States. The datasets will be cleaned, standardized, and integrated where their geographic identifiers, reporting periods, and statistical definitions are compatible. The analysis will focus on the relationship between income levels and inequality, the identification of socioeconomic patterns, and changes in income distribution over time.
 
