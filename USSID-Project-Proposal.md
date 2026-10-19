@@ -2,19 +2,19 @@
 
 ### Project Name: United States Socioeconomic Indicators Database (USSID)
 
-### Team info: 
+### I. Team info: 
 1. Chi Vuong (temporary leader, as when I start the project I couldn't contact the other member).
 - Phone number: 325-895-6997
 - Email: cvuong@angelo.edu / tranchi1701@gmail.com (primary mail)
 2. Alejandro Zuniga
 
-### Project Repo: GitHub repo address
-### Project Description: Explain the project goal in a paragraph (what problem are you trying to solve, what good you are trying to bring to users, etc.)
-### Dataset: Explain your dataset(s), size, features, types (numeric, category, category types), who provided the dataset, purpose, etc.
-### Project details: How do you plan to use the dataset(s) in your project towards the project goals. Give a list of items to-do. These should be Learning Tasks, like prediction, classification, etc. Make a list of at least 5, covering as many types of learning tasks like, prediction(s), classification(s), clustering, etc. This list will be updated later to address the upcoming assignments.
+### II. Project Repo: 
+GitHub repo address
 
-### References:
+### III. Project Description: 
+Explain the project goal in a paragraph (what problem are you trying to solve, what good you are trying to bring to users, etc.)
 
+### IV. Dataset: 
 **Source 1 — Scholarly Article**
 
 Spielman, S. E., Folch, D., & Nagle, N. (2014). Patterns and causes of uncertainty in the American Community Survey. *Applied Geography, 46*, 147–157. https://doi.org/10.1016/j.apgeog.2013.11.002
@@ -88,3 +88,19 @@ Correlation analysis: Investigate relationships between the Gini coefficient, pe
 U.S. Census Bureau. (2024). *ACS 5-year data profiles* [Data set]. https://api.census.gov/data/2024/acs/acs5/profile.html
 
 This dataset provides socioeconomic information across U.S. geographic areas, including income, employment, education, and poverty indicators. It will serve as the principal data source for populating the proposed database. Its geographic identifiers, indicator variables, and statistical estimates will inform the design of the database's major data areas and relationships.
+
+### VI. Project details: How do you plan to use the dataset(s) in your project towards the project goals. Give a list of items to-do. These should be Learning Tasks, like prediction, classification, etc. Make a list of at least 5, covering as many types of learning tasks like, prediction(s), classification(s), clustering, etc. This list will be updated later to address the upcoming assignments.
+
+### VII. References:
+
+Spielman, S. E., Folch, D., & Nagle, N. (2014). Patterns and causes of uncertainty in the American Community Survey. Applied Geography, 46, 147–157. [https://doi.org/10.1016/j.apgeog.2013.11.002](https://doi.org/10.1016/j.apgeog.2013.11.002?utm_source=chatgpt.com)
+
+State of California. (n.d.). Income inequality [Data set]. Data.gov. [https://catalog.data.gov/dataset/income-inequality](https://catalog.data.gov/dataset/income-inequality?utm_source=chatgpt.com)
+
+U.S. Census Bureau. (n.d.). Research and methodology. [https://www.census.gov/programs-surveys/acs/methodology.html](https://www.census.gov/programs-surveys/acs/methodology.html?utm_source=chatgpt.com)
+
+U.S. Census Bureau. (2024). ACS 5-year data profiles [Data set]. [https://api.census.gov/data/2024/acs/acs5/profile.html](https://api.census.gov/data/2024/acs/acs5/profile.html?utm_source=chatgpt.com)
+
+U.S. Census Bureau. (2026a). Households by total money income, race, and Hispanic origin of householder: 1967 to 2025 [Data set]. [https://www2.census.gov/programs-surveys/demo/tables/p60/289/table2.xlsx](https://www2.census.gov/programs-surveys/demo/tables/p60/289/table2.xlsx?utm_source=chatgpt.com)
+
+U.S. Census Bureau. (2026b). Selected measures of household income dispersion: 1967 to 2025 [Data set]. [https://www2.census.gov/programs-surveys/demo/tables/p60/289/table6.xlsx](https://www2.census.gov/programs-surveys/demo/tables/p60/289/table6.xlsx?utm_source=chatgpt.com)
