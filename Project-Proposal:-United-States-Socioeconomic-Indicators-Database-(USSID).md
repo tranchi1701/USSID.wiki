@@ -18,19 +18,19 @@ From a database management perspective, the project will focus on designing a no
 Ultimately, the project seeks to establish a structured and reusable database that supports efficient SQL queries, comparative socioeconomic analysis, and data visualization. It will demonstrate how relational database design and statistical analysis can be combined to investigate socioeconomic disparities in the United States.
 
 ## IV. Dataset: 
-### **Source 1 — Scholarly Article**
+### **Source 1 - Scholarly Article**
 
 Spielman, S. E., Folch, D., & Nagle, N. (2014). Patterns and causes of uncertainty in the American Community Survey. *Applied Geography, 46*, 147–157. https://doi.org/10.1016/j.apgeog.2013.11.002
 
 This scholarly article investigates the causes and geographic patterns of statistical uncertainty in American Community Survey estimates. Its findings suggest that socioeconomic observations should not be stored or interpreted without considering their statistical reliability. For the proposed database, this research supports maintaining margins of error and measurement information associated with statistical observations.
 
-### **Source 2 — Authoritative Government Source**
+### **Source 2 - Authoritative Government Source**
 
 U.S. Census Bureau. (n.d.). *Research and methodology.* https://www.census.gov/programs-surveys/acs/methodology.html
 
 This governmental resource provides information about American Community Survey methodology, statistical quality, and data collection. It helps establish the importance of maintaining consistent indicator definitions, reporting periods, and source documentation. These considerations directly influence the proposed database's information-management requirements.
 
-### **Source 3 — Dataset 1**
+### **Source 3 - Dataset 1**
 
 Name: [State of California - Income Inequality](https://catalog.data.gov/dataset/income-inequality?from_hint=eyJxIjoiaW5lcXVhbGl0eSIsInNvcnQiOiJyZWxldmFuY2UifQ%3D%3D)
 
@@ -51,7 +51,7 @@ IQR and boxplots: Identify unusually unequal locations
 Regression analysis: to quantify the income–inequality relationship (this might be somewhat optional)
 
 
-### **Source 4 — Dataset 2**
+### **Source 4 - Dataset 2**
 
 Name: (table 2) Households by Total Money Income, Race, and Hispanic Origin of Householder: 1967 to 2025
 
@@ -70,7 +70,7 @@ Mean–median gap analysis:  Examine income distribution skewness and whether th
 Correlation analysis: As stated, this is a part of a series of 12 tables. A correlation analysis can help us have an insightful view of the data given.
 
 
-### **Source 5 — Dataset 3**
+### **Source 5 - Dataset 3**
 
 Name: (table 6) Selected Measures of Household Income Dispersion: 1967 to 2025
 
@@ -86,7 +86,7 @@ Time-series analysis: Determine how income inequality has changed over time usin
 Percentile ratio analysis: Compare high-income and low-income households using P90/P10, P90/P50, and P50/P10 ratios.
 Correlation analysis: Investigate relationships between the Gini coefficient, percentile ratios, and mean–median income gap (between table 2 and this table 6).
 
-### **Source 6 — Dataset 4**
+### **Source 6 - Dataset 4**
 
 U.S. Census Bureau. (2024). *ACS 5-year data profiles* [Data set]. https://api.census.gov/data/2024/acs/acs5/profile.html
 
