@@ -3,9 +3,11 @@
 - Phone number: 325-895-6997
 - Email: cvuong@angelo.edu / tranchi1701@gmail.com (primary mail)
 2. Alejandro Zuniga
+- Phone number: 325-205-9145
+- Email: azuniga24@angelo.edu
 
 ## II. Project Repo: 
-GitHub repo address
+GitHub repo address: https://github.com/tranchi1701/USSID/ 
 
 ## III. Project Description: 
 
